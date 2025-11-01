@@ -1,16 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
 
-<?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.finalapplication.HelloController">
-    <padding>
-        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-    </padding>
+<StackPane xmlns="http://javafx.com/javafx"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.example.finalapplication.HelloController"
+           style="-fx-background-color: #e9f3ec;">
+    <VBox alignment="CENTER" spacing="15"
+          style="-fx-background-color: white; -fx-padding: 30; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 10, 0, 0, 2);">
+        <Label text="AutoRide" style="-fx-font-size: 26; -fx-font-weight: bold;"/>
 
-    <Label fx:id="welcomeText"/>
-    <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+        <TextField fx:id="emailField" promptText="Enter your email" prefHeight="40"
+                   style="-fx-border-color: #ccc; -fx-border-radius: 5; -fx-background-radius: 5;"/>
+        <PasswordField fx:id="passwordField" promptText="Enter your password" prefHeight="40"
+                       style="-fx-border-color: #ccc; -fx-border-radius: 5; -fx-background-radius: 5;"/>
+
+        <Button text="Sign In" onAction="#onSignInClick" prefHeight="40" prefWidth="250"
+                style="-fx-background-color: #007a3d; -fx-text-fill: white; -fx-font-size: 14; -fx-background-radius: 5;"/>
+
+        <Label fx:id="messageLabel" textFill="gray" style="-fx-font-size: 13;"/>
+
+        <VBox alignment="CENTER" spacing="3">
+            <Label text="Demo Admin Account:" textFill="gray"/>
+            <Label text="Admin: admin@autoride.com / admin123" textFill="gray" style="-fx-font-size: 12;"/>
+        </VBox>
+    </VBox>
+</StackPane>
